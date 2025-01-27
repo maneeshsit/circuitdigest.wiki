@@ -15,19 +15,19 @@ Steps: Implementing Face Recognition Using the CNN Accelerator. Implementing OFD
 
 **Below is the description of the component's connection. Circuit Diagram Connections:**
 
-MAX78000 Feather Board:
+_MAX78000 Feather Board:_
 Power the board using USB (VCC) or an external 3.3V source. GND is the ground connection.
 
-OLED Display (SSD1306):
+_**OLED Display (SSD1306):**_
 SCL (I2C Clock): Connect to SCL pin on the MAX78000 (usually on pin D2 or another I2C-compatible pin). SDA (I2C Data): Connect to SDA pin on the MAX78000 (usually on pin D3 or another I2C-compatible pin). VCC: Connect to 3.3V on the MAX78000. GND: Connect to GND on the MAX78000.
 
-Camera Module:
+_**Camera Module:**_
 If using a MAX78000 compatible camera module (e.g., Arducam or OV7670): Camera Data Pins: Connect the camera data pins to the respective GPIO pins on the MAX78000 for data transfer. Camera Power (VCC): Connect to 3.3V from the MAX78000. Camera GND: Connect to GND on the MAX78000. Camera I2C (if needed): Connect SCL and SDA to the same I2C bus as the OLED.
 
-Microphone (for Acoustic NFC):
+_**Microphone (for Acoustic NFC):**_
 Microphone Output: Connect to an ADC input pin on the MAX78000. Microphone Power: Connect to 3.3V or VCC on the MAX78000. Microphone GND: Connect to GND on the MAX78000.
 
-Speaker (for Acoustic NFC):
+_**Speaker (for Acoustic NFC):**_
 Speaker Output: Connect to a PWM output pin or a DAC pin (if available) on the MAX78000 for sound generation. Speaker Power: Connect to 3.3V or VCC. Speaker GND: Connect to GND.
 
 **Component Pins Summary:**
