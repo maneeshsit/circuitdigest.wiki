@@ -34,18 +34,18 @@ Speaker Output: Connect to a PWM output pin or a DAC pin (if available) on the M
 
 OLED Display (SSD1306): SDA → MAX78000 SDA (D3). SCL → MAX78000 SCL (D2). VCC → MAX78000 3.3V. GND → MAX78000 GND. Camera Module: Data Pins → GPIO pins on MAX78000 (e.g., P0, P1, P2...). VCC → MAX78000 3.3V. GND → MAX78000 GND. I2C SDA/SCL (if applicable) → MAX78000 SDA (D3) and SCL (D2). Microphone: Output → ADC pin on the MAX78000. VCC → MAX78000 3.3V. GND → MAX78000 GND. Speaker: PWM/DAC Output → PWM/DAC pin on MAX78000. VCC → MAX78000 3.3V. GND → MAX78000 GND.
 
-Step 1: Setup the SSD1306 OLED Display Assuming we are using the I2C interface, first need to set up the I2C communication and initialize the SSD1306 display.
+_Step 1:_ Setup the SSD1306 OLED Display Assuming we are using the I2C interface, first need to set up the I2C communication and initialize the SSD1306 display.
 
-**Step 2: **Adding the SSD1306 Library We need to include or write a driver for the SSD1306 OLED display. Here’s a simplified version assuming a library is available:
+_******Step 2:****_ **Adding the SSD1306 Library We need to include or write a driver for the SSD1306 OLED display. Here’s a simplified version assuming a library is available:
 
-Step 3: Integrate the OLED Display in the Access Control System Modify the access control system to display relevant messages on the OLED display:
+_Step 3:_ Integrate the OLED Display in the Access Control System Modify the access control system to display relevant messages on the OLED display:
 
-**Explanation: ** I2C Initialization: The i2c_init() function sets up the I2C communication on the MAX78000. Adjust the I2C bus and address according to your setup.
+_**Explanation:_ ** I2C Initialization: The i2c_init() function sets up the I2C communication on the MAX78000. Adjust the I2C bus and address according to your setup.
 
-**SSD1306 Initialization: **The ssd1306_init() function initializes the OLED display and clears it.
+_**SSD1306 Initialization:_ **The ssd1306_init() function initializes the OLED display and clears it.
 
-**Displaying Messages: **The display_message() function prints messages to the OLED display.
+*_*Displaying Messages:_ **The display_message() function prints messages to the OLED display.
 
-Access Control Integration: In the loop() function, the OLED display shows different messages depending on the face recognition result and the received password.
+_Access Control Integration:_ In the loop() function, the OLED display shows different messages depending on the face recognition result and the received password.
 
-Considerations: Ensure the SSD1306 driver is compatible with the setup and properly linked in the project. If OLED uses SPI instead of I2C, modify the initialization and communication functions accordingly.
+_**Considerations:**_ Ensure the SSD1306 driver is compatible with the setup and properly linked in the project. If OLED uses SPI instead of I2C, modify the initialization and communication functions accordingly.
