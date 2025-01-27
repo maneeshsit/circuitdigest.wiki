@@ -1,4 +1,4 @@
-**# # Welcome to the circuitdigest wiki!**
+**# Welcome to the circuitdigest wiki!**
 
 To implement an access control system that combines face recognition and OFDM-based acoustic data transmission on the MAX78000 Feather development board, this solution leverages the MAX78000 microcontroller's Convolutional Neural Network (CNN) accelerator for efficient face recognition and peripherals for handling audio input and output. 
 
