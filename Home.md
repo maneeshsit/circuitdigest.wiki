@@ -4,13 +4,11 @@ Code for Face recognition and acoustic NFC based access control system concept T
 
 **Convolutional Neural Network (CNN) Accelerator:** Facilitates fast image recognition using neural network processing. CMOS VGA Image Sensor: Captures images, likely used for face recognition. Digital Microphone: Enables acoustic communication or NFC (Near Field Communication) through sound waves. Acoustic NFC: Provides access control via sound-based NFC technology, potentially communicating with devices acoustically for identification or authentication. LiPo Charger: Power management feature to recharge a LiPo (Lithium Polymer) battery, making the system portable. Micro SD Card Slot: Stores captured images for later processing or access control logs and images. Serial Terminal for LCD or OLED Display: Can interface with a display module, such as LCD or OLED, for visual feedback or system monitoring.
 
-Below are the steps for implementing the solution.
-
-![MAX78000 Feather development board with the connection diagram](https://github.com/maneeshsit/circuitdigest/commit/a0120f10a6435e71018dbcb5c2306b725e9a36b5#diff-2b8a28d631d931c5d2bbea43273a7aa9665a683abc49b436678121389cc50a8e)
+**Below are the steps for implementing the solution.**
 
 Steps: Implementing Face Recognition Using the CNN Accelerator. Implementing OFDM-Based Acoustic Data Transmission (Dhwani). Setup the SSD1306 OLED Display, adding the SSD1306 Library. Integrating the OLED Display in the Access Control System. Compiling and Uploading the Code. Testing the implementation and making necessary changes to the code and redeploying the code. Attached is the circuit diagram for the MAX78000 Feather development board with the following components: 128x64 OLED Display (SSD1306) (using I2C communication) Camera Module (connected to the MAX78000 for face recognition) Microphone/Speaker (for Dhwani OFDM-based communication)
 
-Below is the description of the component's connection. Circuit Diagram Connections:
+**Below is the description of the component's connection. Circuit Diagram Connections:**
 
 MAX78000 Feather Board:
 Power the board using USB (VCC) or an external 3.3V source. GND is the ground connection.
@@ -27,7 +25,7 @@ Microphone Output: Connect to an ADC input pin on the MAX78000. Microphone Power
 Speaker (for Acoustic NFC):
 Speaker Output: Connect to a PWM output pin or a DAC pin (if available) on the MAX78000 for sound generation. Speaker Power: Connect to 3.3V or VCC. Speaker GND: Connect to GND.
 
-Component Pins Summary:
+**Component Pins Summary:**
 
 OLED Display (SSD1306): SDA → MAX78000 SDA (D3). SCL → MAX78000 SCL (D2). VCC → MAX78000 3.3V. GND → MAX78000 GND. Camera Module: Data Pins → GPIO pins on MAX78000 (e.g., P0, P1, P2...). VCC → MAX78000 3.3V. GND → MAX78000 GND. I2C SDA/SCL (if applicable) → MAX78000 SDA (D3) and SCL (D2). Microphone: Output → ADC pin on the MAX78000. VCC → MAX78000 3.3V. GND → MAX78000 GND. Speaker: PWM/DAC Output → PWM/DAC pin on MAX78000. VCC → MAX78000 3.3V. GND → MAX78000 GND.
 
