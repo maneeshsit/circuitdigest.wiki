@@ -4,6 +4,8 @@ Code for Face recognition and acoustic NFC based access control system concept T
 
 **Convolutional Neural Network (CNN) Accelerator:** Facilitates fast image recognition using neural network processing. CMOS VGA Image Sensor: Captures images, likely used for face recognition. Digital Microphone: Enables acoustic communication or NFC (Near Field Communication) through sound waves. Acoustic NFC: Provides access control via sound-based NFC technology, potentially communicating with devices acoustically for identification or authentication. LiPo Charger: Power management feature to recharge a LiPo (Lithium Polymer) battery, making the system portable. Micro SD Card Slot: Stores captured images for later processing or access control logs and images. Serial Terminal for LCD or OLED Display: Can interface with a display module, such as LCD or OLED, for visual feedback or system monitoring.
 
+![](https://github.com/maneeshsit/circuitdigest/blob/main/Circuitdigest.png)
+
 **Below are the steps for implementing the solution.**
 
 Steps: Implementing Face Recognition Using the CNN Accelerator. Implementing OFDM-Based Acoustic Data Transmission (Dhwani). Setup the SSD1306 OLED Display, adding the SSD1306 Library. Integrating the OLED Display in the Access Control System. Compiling and Uploading the Code. Testing the implementation and making necessary changes to the code and redeploying the code. Attached is the circuit diagram for the MAX78000 Feather development board with the following components: 128x64 OLED Display (SSD1306) (using I2C communication) Camera Module (connected to the MAX78000 for face recognition) Microphone/Speaker (for Dhwani OFDM-based communication)
